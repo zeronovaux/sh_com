@@ -90,7 +90,7 @@
   
   /*
    * Font HK Grotesk
-   */
+   
 
 @font-face {
     font-family: 'HK_Grotesk';
@@ -124,6 +124,7 @@
     font-style: normal;
     font-display: swap;
 }
+*/
 
 
 /* ==============================
@@ -685,7 +686,7 @@ a.btn-mod{
 .btn-mod:focus,
 a.btn-mod:hover,
 a.btn-mod:focus{
-    background: #8c32a5;
+    background: #1f9c91;
     color: #fff;
     text-decoration: none;
     outline: none;
@@ -1784,7 +1785,7 @@ html:not(.mobile) .wow-p{
 }
 .main-nav.dark.stick-fixed .logo .logo-text,
 .main-nav.light .logo .logo-text{
-    color: inherit;
+    color: #fff;
 }
 .nav-logo-wrap .logo:before,
 .nav-logo-wrap .logo:after{
@@ -2811,10 +2812,10 @@ a.logo:hover{
     font-family: var(--font-global-alt);
     font-size: 18px;
     font-weight: 400; /*500*/ 
-    color: #757575;
+    color: #444;
 }
 .light-content .section-title-descr{
-    color: #bbb;
+    color: #444444;
 }
 .section-more{
     display: inline-block;
@@ -2952,7 +2953,7 @@ a.logo:hover{
     background-color: #fff;
 }
 .light-content .text-link{
-    color: #fff;
+    color: #444;
     opacity: .9;
 }
 
@@ -3029,10 +3030,10 @@ a.logo:hover{
     font-size: 16px;
     font-weight: 400; /*500*/ 
     line-height: 1.625;
-    color: #757575;
+    color: #444;
 }
 .light-content .services-descr{
-    color: #bbb;
+    color: #444;
 }
 .services-more{
     -webkit-transition: all 0.27s cubic-bezier(0.000, 0.000, 0.580, 1.000);
@@ -3289,7 +3290,7 @@ a.logo:hover{
     color: #111;
 }
 .light-content .alt-features-icon{
-    color: #fff;
+    color: #444;
 }
 .alt-features-icon svg{
     display: block;
@@ -3313,7 +3314,7 @@ a.logo:hover{
     color: #757575;
 }
 .light-content .alt-features-descr{
-    color: #bbb;
+    color: #444;
 }
 
 
@@ -4126,14 +4127,14 @@ a.logo:hover{
     color: #757575;;
 }
 .light-content .post-prev-title a{
-    color: #fff;
+    color: #444;
 }
 .light-content .post-prev-info,
 .light-content .post-prev-info a{
-    color: #bbb;
+    color: #444;
 }
 .light-content .post-prev-text{
-    color: #bbb;
+    color: #444;
 }
 
 /* ==============================
@@ -5210,7 +5211,7 @@ table.shopping-cart-table tr td{
     margin: 0 -20px 0px;
     padding: 0;
     font-size: 15px;
-    background-color: #1b1b1b;
+    background-color: #ffffff;
 }
 .pr-list li{
     padding: 12px 20px;
@@ -6381,38 +6382,14 @@ table.shopping-cart-table tr td{
    ZN Over Rides
    ============================== */
 
-.owl-controls{
-    display: none !important;
-}
 
-/* Define the keyframes for the background animation */
-@keyframes morphColors {
-    0% { background-color: #3661B8; }
-    25% { background-color: #8C32A5; }
-    50% { background-color: #E8295B; }
-    75% { background-color: #22D3D3; }
-    100% { background-color: #3661B8; } /* Loop back to the start */
-}
 
-/* Universal class for any background */
-.morphing-bg {
-    animation: morphColors 30s infinite linear !important;
-}
-@keyframes morphTextColors {
-    0% { color: #8C32A5; }
-    33% { color: #E8295B; }
-    66% { color: #22D3D3; }
-    100% { color: #8C32A5; } /* Loop back to the start */
-}
-.morphing-text {
-    animation: morphTextColors 30s infinite linear;
-}
-/* end rainbow text --------*/
+
 
 
 
 /* ==============================
-   CASE STUDY - ZN Over Rides
+   CASE STUDY - Z N Over Rides
    ============================== */
 
 .case-study ol, .case-study ul {
@@ -6434,8 +6411,8 @@ table.shopping-cart-table tr td{
     list-style-position: outside;   
 }
 .case-study .count-number span {
-    font-size:.8em;
-    opacity:.25;
+    font-size:1.2em;
+    opacity:.85;
 }
 @media screen and (max-width: 574.98px) {
     /* Styles for mobile devices */
@@ -6454,3 +6431,7 @@ table.shopping-cart-table tr td{
   /* ==============================
    END  – CASE STUDY - ZN Over Rides
    ============================== */
+
+   .light-content, .page { 
+        color:#333
+    }
