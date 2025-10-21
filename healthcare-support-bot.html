@@ -1,36 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-    <title>Healthcare Support Bot Cuts Ticket Volume by 65% | Case Study | Sherri Hutchinson</title>
+  <head>
+    <title>From 24 Hours to 2 Minutes | Case Study | Sherri Hutchinson</title>
     <meta charset="utf-8">
-    <meta name="description" content="How Sherri Hutchinson partnered with clinicians and analysts to design a responsible AI support assistant that resolves HIPAA-sensitive requests in minutes and scales institutional knowledge.">
-
-    <!-- Open Graph Tags -->
-    <meta property="og:title" content="Healthcare Support Bot Cuts Ticket Volume by 65% | Sherri Hutchinson">
-    <meta property="og:description" content="Design story: transforming 70,000 help-center articles into a conversational assistant with guardrails, faster resolutions, and measurable adoption.">
+    <meta name="description" content="How an AI-powered, HIPAA-first support assistant transformed an EHR provider’s support experience: 65% fewer tickets, 92% first-response resolution, and minutes—not days—to answers.">
+    <meta property="og:title" content="From 24 Hours to 2 Minutes | Sherri Hutchinson">
+    <meta property="og:description" content="AI support for healthcare that’s fast, compliant, and trusted—minutes to resolution, not 24 hours.">
     <meta property="og:type" content="article">
     <meta property="og:locale" content="en_US">
-
-    <!-- Additional Meta Tags -->
-    <meta name="keywords" content="healthcare support bot, responsible AI, HIPAA compliance, conversational design, service design, case study">
+    <meta name="keywords" content="healthcare support, HIPAA, conversational AI, EHR, retrieval augmented generation, knowledge management, responsible AI, UX case study">
 
     <!-- Schema Markup -->
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@type": "CaseStudy",
-        "name": "Healthcare Support Bot Cuts Ticket Volume by 65%",
-        "description": "Sherri Hutchinson led the research, experience strategy, and AI guardrails for a conversational assistant that dramatically reduced support volume for a leading EHR.",
-        "author": {
-            "@type": "Person",
-            "name": "Sherri Hutchinson"
-        },
-        "industry": "Healthcare Technology",
-        "result": [
-            "65% reduction in support tickets",
-            "92% first-response resolution",
-            "720x faster average response time"
-        ]
+      "@context": "https://schema.org",
+      "@type": "CaseStudy",
+      "name": "From 24 Hours to 2 Minutes",
+      "description": "An AI-powered, HIPAA-first support assistant that transformed an EHR provider’s support experience, cutting ticket volume and accelerating compliant resolutions.",
+      "author": { "@type": "Person", "name": "Sherri Hutchinson" },
+      "industry": "Healthcare Technology",
+      "result": [
+        "65% reduction in support tickets",
+        "92% first-response resolution via assistant",
+        "720x faster response time (minutes vs. 24 hours)",
+        "89% user satisfaction rating",
+        "70,000+ help docs transformed into an intelligent knowledge system"
+      ]
     }
     </script>
 
@@ -39,7 +34,6 @@
 
     <!-- Favicons -->
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E%F0%9F%8C%BC%3C/text%3E%3C/svg%3E">
-
 
     <!-- CSS -->
     <link rel="stylesheet" href="css/bootstrap.min.css">
@@ -50,227 +44,291 @@
     <link rel="stylesheet" href="css/owl.carousel.css">
     <link rel="stylesheet" href="css/animate.min.css">
     <link rel="stylesheet" href="css/splitting.css">
+  </head>
 
-    </head>
-    <body class="appear-animate case-study">
-
+  <body class="appear-animate case-study support-bot">
     <!-- Page Loader -->
     <div class="page-loader dark">
-        <div class="loader">Loading...</div>
+      <div class="loader">Loading...</div>
     </div>
-    <!-- End Page Loader -->
 
     <!-- Skip to Content -->
     <a href="#main" class="btn skip-to-content">Skip to Content</a>
-    <!-- End Skip to Content -->
 
     <!-- Page Wrap -->
     <div class="page bg-dark light-content" id="top">
 
-        <!-- Navigation panel -->
-        <nav class="main-nav dark transparent stick-fixed wow-menubar">
-            <div class="full-wrapper relative clearfix">
+      <!-- Navigation panel -->
+      <nav class="main-nav dark transparent stick-fixed wow-menubar">
+        <div class="full-wrapper relative clearfix">
+          <div class="nav-logo-wrap local-scroll">
+            <a href="index.html" class="logo morphing-text">
+              <span class="logo-text">SHERRI HUTCHINSON</span>
+            </a>
+          </div>
 
-                <!-- Logo ( * your text or image into link tag *) -->
-                <div class="nav-logo-wrap local-scroll">
-                    <a href="index.html" class="logo morphing-text">
-                        <!-- <img src="images/logo-white.png" alt="ZeroNova" width="188" height="37" /> -->
-                        <span class="logo-text">SHERRI HUTCHINSON</span>
-                    </a>
-                </div>
+          <div class="mobile-nav" role="button" tabindex="0">
+            <i class="fa fa-bars"></i>
+            <span class="sr-only">Menu</span>
+          </div>
 
-                <!-- Mobile Menu Button -->
-                <div class="mobile-nav" role="button" tabindex="0">
-                    <i class="fa fa-bars"></i>
-                    <span class="sr-only">Menu</span>
-                </div>
+          <div class="inner-nav desktop-nav">
+            <ul class="clearlist scroll-nav local-scroll">
+              <li><a href="index.html#about">About</a></li>
+              <li><a href="index.html#services">Expertise</a></li>
+              <li><a href="index.html#work">Case Studies</a></li>
+              <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <!-- End Navigation panel -->
 
-                <!-- Main Menu -->
-                <div class="inner-nav desktop-nav">
-                    <ul class="clearlist scroll-nav local-scroll">
-                        <li><a href="index.html#about">About</a></li>
-                        <li><a href="index.html#services">Expertise</a></li>
-                        <li><a href="index.html#work">Case Studies</a></li>
-                        <li><a href="index.html#contact">Contact</a></li>
-                    </ul>
+      <main id="main">
+        <!-- Home Section -->
+        <section class="page-section bg-dark-alfa-70 pt-sm-100" data-background="images/portfolio/ai-bot-header.jpg">
+          <div class="container relative">
+            <div class="row">
+              <div class="col-md-8">
+                <div class="wow fadeInUpShort" data-wow-delay=".1s">
+                  <h1 class="hs-line-7 mb-20 mb-xs-10">From 24 Hours to 2 Minutes</h1>
                 </div>
-                <!-- End Main Menu -->
+                <div class="wow fadeInUpShort" data-wow-delay=".2s">
+                  <p class="hs-line-6 opacity-075 mb-20 mb-xs-0">
+                    We transformed an EHR provider’s support experience with a HIPAA-first conversational assistant that delivers accurate answers in minutes—not days.
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-4 mt-30 wow fadeInUpShort" data-wow-delay=".1s">
+                <div class="mod-breadcrumbs text-end">
+                  <a href="index.html#work"><- Back to Case Studies</a>&nbsp;
+                </div>
+              </div>
             </div>
-        </nav>
-        <!-- End Navigation panel -->
+          </div>
+        </section>
+        <!-- Divider -->
+        <hr class="mt-0 mb-0 white morphing-bg" />
 
-        <main id="main">
-            <!-- Home Section -->
-            <section class="page-section bg-dark-alfa-70 pt-sm-100" data-background="images/portfolio/ai-bot-header.jpg">
-                <div class="container relative">
+        <!-- Challenge -->
+        <section class="page-section bg-gray-lighter light-content pt-100 pt-sm-50 pb-sm-10">
+          <div class="container relative">
+            <div class="row align-items-start">
+              <div class="col-lg-7 mb-40">
+                <h2 class="section-title mb-30">The challenge</h2>
+                <p>
+                  In healthcare software, every minute spent troubleshooting is a minute not spent on patient care. A leading EHR provider faced
+                  mounting delays and dissatisfaction: Level-1 support had been outsourced overseas, where language barriers, limited clinical training,
+                  and complex EHR workflows stretched first responses to <strong>24 hours</strong> or more for basic questions.
+                </p>
+                <p>
+                  Meanwhile, the organization’s own knowledge base—<strong>70,000+</strong> help documents—was effectively hidden in plain sight.
+                  Search was brittle, navigation demanded insider jargon, and content wasn’t mapped to real clinical workflows. The mandate was clear:
+                  design a <strong>HIPAA-compliant</strong>, trustworthy support experience that delivers clinically correct guidance in <strong>minutes</strong>,
+                  integrates cleanly into existing tools, and measurably reduces ticket volume.
+                </p>
+              </div>
 
-                    <div class="row">
-
-                        <div class="col-md-8">
-                            <div class="wow fadeInUpShort" data-wow-delay=".1s">
-                                <h1 class="hs-line-7 mb-20 mb-xs-10">Healthcare Support Bot Cuts Ticket Volume by 65%</h1>
-                            </div>
-                            <div class="wow fadeInUpShort" data-wow-delay=".2s">
-                                <p class="hs-line-6 opacity-075 mb-20 mb-xs-0">
-                                    A conversational assistant for a leading EHR now resolves HIPAA-sensitive issues in minutes and frees analysts to focus on complex care scenarios.
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="col-md-4 mt-30 wow fadeInUpShort" data-wow-delay=".1s">
-                            <div class="mod-breadcrumbs text-end">
-                                <a href="index.html#work"><- Back to Case Studies</a>&nbsp;
-                            </div>
-                        </div>
-
-                    </div>
-
+              <div class="col-lg-4 offset-lg-1">
+                <div class="radial-progress mb-30">
+                  <div class="counter-item">
+                    <div class="count-number"><span class="count">65</span>%</div>
+                    <div class="count-descr"><span class="count-title">Reduction in total support tickets</span></div>
+                  </div>
                 </div>
-            </section>
-            <!-- End Home Section -->
-            <!-- Divider -->
-            <hr class="mt-0 mb-0 white morphing-bg" />
-            <!-- End Divider -->
-
-            <!-- Challenge Section -->
-            <section class="page-section bg-gray-lighter light-content pt-100 pt-sm-50 pb-sm-10">
-                <div class="container relative">
-
-                    <div class="row align-items-start">
-                        <div class="col-lg-7 mb-40">
-                            <h2 class="section-title mb-30">The challenge</h2>
-                            <p>Support queues ballooned as more hospitals adopted the client’s EHR platform. Analysts spent hours triaging redundant tickets, while clinicians waited days for answers to simple workflow issues. The knowledge base contained 70,000 articles, but it was impossible to navigate without knowing the exact jargon.</p>
-                            <p>The company wanted to explore a generative AI assistant. My job was to design an experience that clinicians could trust, that legal could approve, and that analysts could maintain.</p>
-                        </div>
-                        <div class="col-lg-4 offset-lg-1">
-                            <div class="radial-progress mb-30">
-                                <div class="counter-item">
-                                    <div class="count-number"><span class="count">65</span>%</div>
-                                    <div class="count-descr">
-                                        <span class="count-title">Reduction in total ticket volume</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="radial-progress mb-30">
-                                <div class="counter-item">
-                                    <div class="count-number"><span class="count">92</span>%</div>
-                                    <div class="count-descr">
-                                        <span class="count-title">First-response resolution via the assistant</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="radial-progress">
-                                <div class="counter-item">
-                                    <div class="count-number"><span class="count">720</span>x</div>
-                                    <div class="count-descr">
-                                        <span class="count-title">Faster average response time</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
+                <div class="radial-progress mb-30">
+                  <div class="counter-item">
+                    <div class="count-number"><span class="count">92</span>%</div>
+                    <div class="count-descr"><span class="count-title">First-response resolutions via assistant</span></div>
+                  </div>
                 </div>
-            </section>
-            <!-- End Challenge Section -->
-
-            <!-- Approach Section -->
-            <section class="page-section bg-white light-content pt-80 pt-sm-50">
-                <div class="container relative">
-                    <div class="row">
-                        <div class="col-lg-6 mb-40">
-                            <h3 class="section-title">What we did</h3>
-                            <ul class="sf-list pr-list">
-                                <li>Mapped the full support ecosystem—from clinicians and practice admins to tier-three analysts—to understand intents, risk tolerance, and handoff rituals.</li>
-                                <li>Audited the knowledge base, tagging HIPAA-sensitive content and surfacing contradictions that could confuse the model.</li>
-                                <li>Designed a conversational UI with tone guidance, confidence indicators, and structured follow-ups when human escalation was required.</li>
-                                <li>Built governance templates with legal and compliance covering prompt injection, PHI handling, and analyst override workflows.</li>
-                            </ul>
-                        </div>
-                        <div class="col-lg-5 offset-lg-1 mb-40">
-                            <h3 class="section-title">What we learned</h3>
-                            <p>Trust hinged on transparency. Clinicians needed to know when they were interacting with AI, what data was being accessed, and how their conversation was stored. Analysts needed ways to monitor responses in real time and improve them without retraining a model.</p>
-                            <p>By integrating the assistant into existing ticketing tools instead of forcing a separate portal, we respected established workflows and captured the analytics leaders needed to prove value.</p>
-                        </div>
-                    </div>
+                <div class="radial-progress">
+                  <div class="counter-item">
+                    <div class="count-number"><span class="count">720</span>x</div>
+                    <div class="count-descr"><span class="count-title">Faster average response time</span></div>
+                  </div>
                 </div>
-            </section>
-            <!-- End Approach Section -->
+              </div>
+            </div><!-- /row -->
+          </div>
+        </section>
 
-            <!-- Outcomes Section -->
-            <section class="page-section bg-gray-lighter light-content pt-80 pt-sm-50">
-                <div class="container relative">
-                    <div class="row align-items-center">
-                        <div class="col-lg-6 mb-40">
-                            <h3 class="section-title">Outcome</h3>
-                            <p>The AI assistant now resolves the majority of questions in seconds, and it guides clinicians to human help with context intact when needed. Analysts shifted from reactive triage to proactive knowledge management, improving content quality and closing gaps uncovered by the bot.</p>
-                            <p>With success metrics in place, leadership expanded the program to cover onboarding, revenue-cycle operations, and patient portal support—each extension guided by the same responsible AI framework.</p>
-                        </div>
-                        <div class="col-lg-6">
-                            <img src="images/portfolio/ai-bot_desktop.png" alt="Screens from the healthcare support assistant" class="img-responsive wow fadeInUpShort" data-wow-delay=".1s">
-                        </div>
-                    </div>
+        <!-- What We Did -->
+        <section class="page-section bg-white light-content pt-80 pt-sm-50">
+          <div class="container relative">
+            <div class="row">
+              <div class="col-lg-6 mb-40">
+                <h3 class="section-title">What we did</h3>
+                <ul class="sf-list pr-list">
+                  <li><strong>Ecosystem mapping & research:</strong> Shadowed clinicians and admins, interviewed support analysts, and analyzed ticket patterns to identify handoff pain, PHI touchpoints, and high-volume intents.</li>
+                  <li><strong>Knowledge base transformation (70,000+ docs):</strong> Audited and re-tagged content, resolved contradictions, and built retrieval patterns that understand clinical terminology, synonyms, and EHR-specific slang.</li>
+                  <li><strong>HIPAA-first conversational UX:</strong> Transparent AI indicators, confidence signals, PHI-aware prompts, and tight escalation to humans with preserved context.</li>
+                  <li><strong>Governance & guardrails:</strong> Codified PHI handling, RBAC, audit logging, prompt-injection mitigation, and analyst override workflows with legal/compliance.</li>
+                  <li><strong>In-flow delivery:</strong> Embedded the assistant in existing ITSM/ticketing tools to match where work already happens and accelerate adoption.</li>
+                </ul>
+              </div>
+
+              <div class="col-lg-5 offset-lg-1 mb-40">
+                <h3 class="section-title">The support journey we designed for</h3>
+                <ul class="sf-list pr-list">
+                  <li><strong>1) Issue identification & understanding:</strong> Parses medical terminology and EHR language to pinpoint root causes.</li>
+                  <li><strong>2) HIPAA-compliant solution delivery:</strong> Provides accurate guidance with explicit PHI boundaries and redaction rules.</li>
+                  <li><strong>3) Contextual follow-ups:</strong> Asks targeted clarifiers like an experienced analyst—only when needed.</li>
+                  <li><strong>4) Continuous learning:</strong> Captures gaps and feedback to improve content and retrieval over time.</li>
+                </ul>
+                <p class="mt-10">
+                  The result is a support experience that feels human—without adding headcount—and remains compliant by design.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Under the Hood -->
+        <section class="page-section bg-gray-lighter light-content pt-80 pt-sm-50">
+          <div class="container relative">
+            <div class="row">
+              <div class="col-lg-12 mb-20">
+                <h3 class="section-title">Under the hood</h3>
+              </div>
+              <div class="col-lg-7 mb-40">
+                <p class="mb-10">A simple interface masks a resilient, compliant stack:</p>
+                <ul class="sf-list pr-list">
+                  <li><strong>Retrieval-augmented answers:</strong> Maps clinician phrasing to canonical workflows and cites the exact articles used.</li>
+                  <li><strong>PHI-aware orchestration:</strong> Selective redaction and scoped context windows; conversations remain auditable.</li>
+                  <li><strong>Secure integration:</strong> RBAC, encryption, and audit trails across the assistant and ITSM systems.</li>
+                  <li><strong>Analyst control plane:</strong> Update content and intents without model retraining; safe overrides for edge cases.</li>
+                </ul>
+              </div>
+              <div class="col-lg-5">
+                <div class="highlight bg-white p-20 radius-8">
+                  <ul class="sf-list">
+                    <li>Lives inside existing support tools—no new portal to learn.</li>
+                    <li>Confidence and compliance signals build trust with clinicians.</li>
+                    <li>Content governance turns tribal knowledge into reusable guidance.</li>
+                  </ul>
                 </div>
-            </section>
-            <!-- End Outcomes Section -->
+              </div>
+            </div>
+          </div>
+        </section>
 
-            <!-- CTA Section -->
-            <section class="page-section bg-white light-content pt-80 pt-sm-60">
-                <div class="container relative">
-                    <div class="row align-items-center">
-                        <div class="col-lg-8 mb-sm-40">
-                            <h3 class="section-title">Need to scale support without scaling headcount?</h3>
-                            <p>I help teams transform scattered knowledge into reliable, safe automation—from journey mapping and data audits to content strategy and enablement.</p>
-                        </div>
-                        <div class="col-lg-4 text-lg-end">
-                            <a href="index.html#contact" class="btn btn-mod btn-w btn-large btn-round morphing-bg">Connect with Sherri</a>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <!-- End CTA Section -->
+        <!-- What We Learned -->
+        <section class="page-section bg-white light-content pt-80 pt-sm-50">
+          <div class="container relative">
+            <div class="row">
+              <div class="col-lg-6 mb-40">
+                <h3 class="section-title">What we learned</h3>
+                <p>
+                  <strong>Trust beats novelty.</strong> Clinicians wanted clarity on when AI was in the loop, what data it could see, and how long conversations were retained.
+                  Analysts needed oversight and the ability to improve answers rapidly. Embedding the assistant where tickets already originate respected
+                  established workflows and produced the analytics leaders needed to refine knowledge and prove ROI.
+                </p>
+              </div>
+              <div class="col-lg-6">
+                <blockquote class="blockquote">
+                  <p>
+                    “The AI support system completely transformed how our medical staff interacts with the EHR platform. What used to be a frustrating 24-hour wait is now resolved in minutes, allowing our practitioners to focus on patient care instead of software issues.”
+                  </p>
+                  <footer>— <strong>Sarah Johnson</strong>, Chief Medical Information Officer, Regional Health Network</footer>
+                </blockquote>
+              </div>
+            </div>
+          </div>
+        </section>
 
-            <!-- Divider -->
-            <hr class="mt-0 mb-0 white morphing-bg" />
-            <!-- End Divider -->
+        <!-- Results -->
+        <section class="page-section bg-gray-lighter light-content pt-80 pt-sm-50">
+          <div class="container relative">
+            <div class="row align-items-center">
+              <div class="col-lg-6 mb-40">
+                <h3 class="section-title">Outcome</h3>
+                <p>The transformation was immediate and measurable:</p>
+                <ul class="sf-list pr-list">
+                  <li><strong>⬇ 65%</strong> reduction in total support tickets</li>
+                  <li><strong>⬆ 92%</strong> first-response resolution via assistant</li>
+                  <li><strong>⬆ 720×</strong> faster average response time (minutes vs. 24 hours)</li>
+                  <li><strong>⬆ 89%</strong> user satisfaction rating</li>
+                </ul>
+                <p class="mt-20">
+                  Beyond the numbers, staff were redeployed to higher-complexity issues while the assistant handled routine, policy-bound, and “how do I…” questions—always within HIPAA constraints.
+                  Clinicians noted the assistant’s consistency with medical terminology and EHR specifics compared to prior L1 pathways.
+                </p>
+              </div>
+              <div class="col-lg-6">
+                <img src="images/portfolio/support-bot_details.png" alt="Artifacts from the HIPAA-first AI support assistant" class="img-responsive wow fadeInUpShort" data-wow-delay=".1s">
+              </div>
+            </div>
+          </div>
+        </section>
 
-        </main>
+        <!-- Why It Worked -->
+        <section class="page-section bg-white light-content pt-80 pt-sm-60">
+          <div class="container relative">
+            <div class="row">
+              <div class="col-lg-12">
+                <h3 class="section-title">Why it worked</h3>
+              </div>
+              <div class="col-lg-3 mb-20">
+                <h4 class="section-subtitle">Principal-led strategy</h4>
+                <p>End-to-end ownership kept UX, AI, and compliance tightly aligned from discovery through launch.</p>
+              </div>
+              <div class="col-lg-3 mb-20">
+                <h4 class="section-subtitle">Compliance-first</h4>
+                <p>HIPAA served as the design framework—building trust without limiting functionality.</p>
+              </div>
+              <div class="col-lg-3 mb-20">
+                <h4 class="section-subtitle">Evidence-driven</h4>
+                <p>Every pattern was validated with clinicians under real time pressure and high cognitive load.</p>
+              </div>
+              <div class="col-lg-3 mb-20">
+                <h4 class="section-subtitle">Built to scale</h4>
+                <p>Content governance and retrieval patterns let analysts evolve answers quickly—without major rebuilds.</p>
+              </div>
+            </div>
+          </div>
+        </section>
 
-        <!-- Footer -->
-        <footer class="page-section bg-dark-lighter light-content footer pb-100 pb-sm-50">
-            <div class="container">
+        <!-- CTA -->
+        <section class="page-section bg-gray-lighter light-content pt-80 pt-sm-60">
+          <div class="container relative">
+            <div class="row align-items-center">
+              <div class="col-lg-8 mb-sm-40">
+                <h3 class="section-title">Need to scale support without scaling headcount?</h3>
+                <p>
+                  I help teams turn scattered knowledge into reliable, safe automation—from journey mapping and data audits to content strategy and enablement.
+                  The roadmap ahead includes ongoing learning loops, expansion into clinical onboarding and revenue cycle, deeper integrations, and policy updates that track evolving regulations.
+                </p>
+              </div>
+              <div class="col-lg-4 text-lg-end">
+                <a href="index.html#contact" class="btn btn-mod btn-w btn-large btn-round morphing-bg">Schedule time with Sherri</a>
+              </div>
+            </div>
+          </div>
+        </section>
 
+        <!-- Divider -->
+        <hr class="mt-0 mb-0 white morphing-bg" />
+      </main>
 
-                <!-- Footer Text -->
-                <div class="footer-text">
+      <!-- Footer -->
+      <footer class="page-section bg-dark-lighter light-content footer pb-100 pb-sm-50">
+        <div class="container">
+          <div class="footer-text">
+            <div class="footer-copy">
+              <a href="index.html">© Sherri Hutchinson 2025</a>
+            </div>
+            <div class="footer-made">
+              Humble pilots. Measurable outcomes.
+            </div>
+          </div>
+        </div>
 
-                    <!-- Copyright -->
-                    <div class="footer-copy">
-                        <a href="index.html">© Sherri Hutchinson 2025</a>
-                    </div>
-                    <!-- End Copyright -->
-
-                    <div class="footer-made">
-                        Service design that respects clinicians and compliance.
-                    </div>
-
-                </div>
-                <!-- End Footer Text -->
-
-             </div>
-
-             <!-- Top Link -->
-             <div class="local-scroll">
-                 <a href="#top" class="link-to-top"><i class="link-to-top-icon"></i><span class="sr-only">Scroll to top</span></a>
-             </div>
-             <!-- End Top Link -->
-
-        </footer>
-        <!-- End Footer -->
-
+        <div class="local-scroll">
+          <a href="#top" class="link-to-top"><i class="link-to-top-icon"></i><span class="sr-only">Scroll to top</span></a>
+        </div>
+      </footer>
     </div>
-    <!-- End Page Wrap -->
-
 
     <!-- JS -->
     <script src="js/jquery.min.js"></script>
@@ -295,6 +353,5 @@
     <script src="js/jquery.ajaxchimp.min.js"></script>
     <script src="js/objectFitPolyfill.min.js"></script>
     <script src="js/splitting.min.js"></script>
-
-    </body>
+  </body>
 </html>
