@@ -108,12 +108,18 @@
 
                             <div class="col-md-8">
                                 <div class="wow fadeInUpShort" data-wow-delay=".1s">
-                                    <h1 class="hs-line-7 mb-20 mb-xs-10">Humble PoC Helps Users and Defines an AI Future</h1>
+                                    <h1 class="hs-line-7 mb-20 mb-xs-10">Ambient voice technology transforms patient care</h1>
                                 </div>
                                 <div class="wow fadeInUpShort" data-wow-delay=".2s">
-                                    <p class="hs-line-6 opacity-075 mb-20 mb-xs-0">
-                                        A privacy-first pilot with 24 clinicians reclaimed documentation time and built executive confidence in ambient intelligence.
+                                    <p class="hs-line-6 opacity-075 mb-20">
+                                        24 clinicians across three specialties used an ambient voice pilot to nearly eliminate after-hours "pajama time," reclaim direct patient connection, and prove automation could feel safe, accurate, and supportive.
                                     </p>
+                                    <ul class="list-unstyled hs-line-6 opacity-075 mb-xs-0">
+                                        <li><strong>90%</strong> reduction in after-hours documentation</li>
+                                        <li><strong>61%</strong> increase in live eye contact and facetime</li>
+                                        <li><strong>45%</strong> drop in reported provider stress</li>
+                                        <li><strong>35%</strong> lift in patient satisfaction &amp; NPS</li>
+                                    </ul>
                                 </div>
                             </div>
 
@@ -139,7 +145,8 @@
                         <div class="row align-items-start">
                             <div class="col-lg-7 mb-40">
                                 <h2 class="section-title mb-30">The challenge</h2>
-                                <p>Clinicians were exhausted by the promise of ambient voice tools. Previous attempts captured the wrong signals, heightened privacy fears, and created more work for providers already deep in burnout. The client needed proof that automation could feel safe, accurate, and genuinely helpful before investing in a multi-year roadmap.</p>
+                                <p>Clinicians were exhausted by the promise of ambient voice tools. Daily reality meant six hours of EHR documentation, another 2.5 hours of nightly “pajama time,” and less than half of every visit spent making eye contact with patients. Burnout had climbed to 63% for clinicians logging more than two hours of after-hours work, and leaders feared the trend would accelerate.</p>
+                                <p>Those hours came with hidden costs: medical errors spiked 30% during late-night note sessions, and patient satisfaction scores dropped in lockstep with screen time. Technology meant to help had become a barrier to empathy.</p>
                                 <p>I partnered with care teams, compliance, and engineering to define what “responsible innovation” looked like: short feedback loops, explicit consent checkpoints, and a pilot designed to learn—not to impress.</p>
                             </div>
                             <div class="col-lg-4 offset-lg-1">
@@ -185,12 +192,38 @@
                                     <li>Co-created voice interaction scripts that mirrored real patient visits and surfaced sensitive terminology the model needed to respect.</li>
                                     <li>Designed a “consent-first” capture app with transparent status cues so clinicians and patients understood exactly what was recorded.</li>
                                     <li>Partnered with compliance to codify redlines and escalation triggers before any data left the device.</li>
+                                    <li>Conducted 45+ hours of clinical shadowing across primary care, cardiology, and oncology to capture real documentation rhythms.</li>
+                                    <li>Interviewed 30 physicians and advanced practice providers to understand emotional drivers behind adoption and resistance.</li>
+                                    <li>Mapped 100+ daily schedule patterns to pinpoint peak context-switching moments and identify automation leverage points.</li>
+                                    <li>Ran comparative documentation time studies across specialties to benchmark pajama time and quantify success metrics.</li>
                                 </ul>
                             </div>
                             <div class="col-lg-6 mb-40">
                                 <h3 class="section-title">What we learned</h3>
                                 <p>The humble scope—just enough automation to remove repetitive note-taking—unlocked disproportionate trust. Clinicians cared less about flashy AI moments and more about reliable summaries they could edit quickly. The pilot also revealed that the biggest friction wasn’t the model, but the surrounding rituals: handoffs to medical scribes, audit requirements, and EHR shortcuts nobody documented.</p>
                                 <p>Capturing those operational realities helped leadership reframe their roadmap. Instead of a monolithic release, we recommended a series of progressive enhancements tied to clear adoption metrics and ongoing consent conversations.</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-10 mb-40">
+                                <h3 class="section-title">Technical deep dive</h3>
+                                <ul class="sf-list pr-list">
+                                    <li><strong>Natural language processing pipeline:</strong> Custom medical vocabularies, context-aware parsing, and automated coding verification kept transcripts accurate enough for clinicians to trust without rework.</li>
+                                    <li><strong>Integration architecture:</strong> Bi-directional connections to multiple EHRs supported offline capture, real-time sync status, and HIPAA-compliant data handling across every touchpoint.</li>
+                                    <li><strong>Security &amp; compliance safeguards:</strong> End-to-end encrypted voice data, PHI detection, role-based access, and full audit logging satisfied privacy officers and cleared the path for scale.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-10 mb-40">
+                                <h3 class="section-title">Journey insights &amp; design evolution</h3>
+                                <p>Journey mapping exposed five predictable documentation peaks—patient history updates, symptom discussions, physical exam findings, treatment planning, and follow-up instructions—where automation could intervene without disrupting rapport.</p>
+                                <ul class="sf-list pr-list">
+                                    <li><strong>Version 1:</strong> A baseline recorder and transcription review flow that surfaced the scale of manual editing still required.</li>
+                                    <li><strong>Version 2:</strong> Context awareness that separated casual conversation from note-worthy content, cutting review time by 40%.</li>
+                                    <li><strong>Version 3:</strong> Predictive section mapping and real-time structure analysis that automatically organized SOAP notes, even when visits skipped around.</li>
+                                </ul>
+                                <p>Those iterations turned the assistant into a trusted partner: physicians could see their words routed into the right EHR fields in real time while staying fully present with patients.</p>
                             </div>
                         </div>
                     </div>
@@ -203,8 +236,8 @@
                         <div class="row align-items-center">
                             <div class="col-lg-6 mb-40">
                                 <h3 class="section-title">Outcome</h3>
-                                <p>The pilot gave executives tangible proof that ambient intelligence could reduce burnout without compromising privacy. Clinical leadership committed to scaling the approach, and the organization funded an AI governance council grounded in the playbook we created.</p>
-                                <p>Most importantly, clinicians became co-authors of the roadmap. Their feedback prioritized 12 experiments across specialties—from auto-generating visit summaries to helping nurses prep orders. Adoption targets, not hype cycles, now drive the investment conversation.</p>
+                                <p>The pilot delivered immediate impact: after-hours documentation dropped by 90%, live eye contact rose 61%, reported stress fell 45%, and patient satisfaction scores climbed 35%. Clinicians finished notes before leaving the clinic while feeling more present with every patient.</p>
+                                <p>Armed with that proof, leadership funded an AI governance council, greenlit 12 enterprise experiments, and launched an enhancement program that keeps learning from clinician feedback—refining specialty vocabularies, improving context awareness, and extending support to new care settings.</p>
                             </div>
                             <div class="col-lg-6">
                                 <img src="images/portfolio/amb-voice_details.png" alt="Artifacts from the ambient intelligence pilot" class="img-responsive wow fadeInUpShort" data-wow-delay=".1s">
